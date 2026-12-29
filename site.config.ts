@@ -537,7 +537,7 @@ export const site = {
   /* --- SEO (per page; mirrors the route structure) --- */
   seo: {
     siteName: "Jaws Painting",
-    url: "https://jawspainting.com", // TODO: confirm final domain
+    url: "https://www.jawspaintingco.com",
     pages: {
       home: {
         path: "/",
